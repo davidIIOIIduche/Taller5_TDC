@@ -1,0 +1,29 @@
+* C:\Users\David\OneDrive\Escritorio\Control\Talleres\Taller 5\Draft5.asc
+C1 Vcap 0 220µF
+XU1 0 N007 VCC VCC- N008 level2 Avol=1Meg GBW=10Meg Slew=10Meg Ilimit=25m Rail=0 Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg
+V1 VCC 0 5
+V2 0 VCC- 5
+R2 N008 N007 10k
+R3 N007 N006 10k
+XU2 0 N004 VCC VCC- N006 level2 Avol=1Meg GBW=10Meg Slew=10Meg Ilimit=25m Rail=0 Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg
+R5 N005 N004 100
+R6 N004 error 10k
+C2 N006 N005 10µ
+XU3 0 N003 VCC VCC- error level2 Avol=1Meg GBW=10Meg Slew=10Meg Ilimit=25m Rail=0 Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg
+R7 error N003 10k
+C3 N004 error 10µ
+R4 N003 N002 10k
+XU4 0 N001 VCC VCC- N002 level2 Avol=1Meg GBW=10Meg Slew=10Meg Ilimit=25m Rail=0 Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg
+R8 N002 N001 10k
+XU5 0 N009 VCC VCC- N010 level2 Avol=1Meg GBW=10Meg Slew=10Meg Ilimit=25m Rail=0 Vos=0 En=0 Enk=0 In=0 Ink=0 Rin=500Meg
+R9 N010 N009 10k
+R10 N001 REF 10k
+R11 N001 N010 10k
+R12 N009 Vcap 10k
+R13 REF VCC 100
+R14 0 REF 10
+E1 Vcap 0 N008 0 LAPLACE {4.545e04} {s^2 + 50*s + 4.545e04}
+.tran 0 420msec 10m 20e-7 uic
+.lib UniversalOpAmp2.lib
+.backanno
+.end

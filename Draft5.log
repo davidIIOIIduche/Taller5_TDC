@@ -1,0 +1,26 @@
+Questionable use of curly braces in "e1 vcap 0 n008 0 laplace  4.545e04  {s^2+50*s+4.545e04}"
+    Error: undefined symbol in: "[s]^2+50*s+4.545e04"
+Circuit: * C:\Users\David\OneDrive\Escritorio\Control\Talleres\Taller 5\Draft5.asc
+
+Error on line 25 : e1 vcap 0 n008 0 laplace  4.545e04  (s^2+50*s+4.545e04)
+	 Unknown parameter "s^2+50*s+4.545e04"
+Laplace(E1): Window=840ms Nfft=32768
+Per .tran options, skipping operating point for transient analysis.
+
+Date: Sat Nov 15 11:54:49 2025
+Total elapsed time: 12.172 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 421330
+traniter = 421330
+tranpoints = 210385
+accept = 210278
+rejected = 107
+matrix size = 23
+fillins = 10
+solver = Normal
+Matrix Compiler1: 1.83 KB object code size  0.4/0.2/[0.1]
+Matrix Compiler2: 2.70 KB object code size  0.2/0.3/[0.2]
+
